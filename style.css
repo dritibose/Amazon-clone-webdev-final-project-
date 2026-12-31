@@ -18,16 +18,16 @@ body{
 
 }
 .product-container {
-    display: grid;
-    grid-template-columns: repeat(7, minmax(0, 1fr));
+    display: flex;
     gap: 10px;
     width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 5px;
 }
 
 .product-card {
-    width: 100%;
+    flex: 0 0 200px;
     overflow: hidden;
     border-radius: 15px;
 }
@@ -78,13 +78,13 @@ body {
 }
 
 .navbar {
-    display: flex;              /* puts logo, links and actions in one row */
+    display: flex;              
     align-items: center;
     gap: 30px;
     padding: 10px 20px;
-    background-color: #232f3e;  /* Amazon-style dark blue */
-    white-space: nowrap;        /* stops text from wrapping */
-    overflow-x: auto;           /* scrolls on small screens */
+    background-color: #232f3e;  
+    white-space: nowrap;        
+    overflow-x: auto;           
 }
 
 .logo {
@@ -94,15 +94,15 @@ body {
 }
 
 .nav-links {
-    display: flex;              /* puts list items side by side */
+    display: flex;              
     gap: 20px;
-    list-style: none;           /* removes bullets */
+    list-style: none;           
 }
 
 .actions {
     display: flex;
     gap: 20px;
-    margin-left: auto;          /* pushes Cart and Login to the right */
+    margin-left: auto;          
 }
 
 .navbar a {
@@ -114,6 +114,30 @@ body {
 }
 
 .navbar a:hover {
-    border-color: white;        /* Amazon-style hover box */
+    border-color: white;        
     border-radius: 2px;
+}
+.empty-space {
+    flex: 1;
+}
+.navibar {
+    background-color: #131921;
+    color: white;
+}
+
+.navibar a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 6px 8px;
+    border: 1px solid transparent;
+}
+.navibar {
+    display: flex;              
+    align-items: center;
+    gap: 30px;
+    padding: 10px 20px;
+    background-color: #232f3e;  
+    white-space: nowrap;        
+    overflow-x: auto;           
 }
