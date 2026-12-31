@@ -109,3 +109,12 @@
     }
 
 }
+
+.paylayout{
+    display:grid;
+    grid-template-columns: 300px 1fr;
+    gap: 25px;
+    width: 100%;
+    padding: 15px 25px;
+    align-items: start;
+}
