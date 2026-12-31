@@ -37,6 +37,7 @@ body {
 
 .product-card {
 
+
     width: 380px;
     border: 1px solid #ddd;
     padding: 8px;
@@ -56,7 +57,7 @@ body {
 }
 
 .product-details h3 {
-    font-size: 19px;
+    font-size: 14px;
     font-weight: normal;
     line-height: 1.4;
     margin-bottom: 8px;
@@ -83,22 +84,22 @@ body {
 }
 
 .price {
-    font-size: 27px;
+    font-size: 15px;
     margin-bottom: 5px;
 }
 
 .rupee {
-    font-size: 17px;
+    font-size: 10px;
     vertical-align: top;
 }
 
 .mrp {
-    font-size: 14px;
+    font-size: 11px;
     color: #666;
 }
 
 .discount {
-    font-size: 14px;
+    font-size: 10px;
 }
 
 .bank {
@@ -108,7 +109,7 @@ body {
 }
 
 .delivery, .fast {
-    font-size: 15px;
+    font-size: 10px;
     margin-bottom: 8px;
 }
 
@@ -126,4 +127,15 @@ body {
 .offers a {
     color: #24718c;
     text-decoration: none;
+}
+
+.products {
+    display: flex;
+    gap: 15px;
+    align-items: stretch;
+}
+
+.product-card {
+    flex: 1;
+    min-width: 0;
 }
